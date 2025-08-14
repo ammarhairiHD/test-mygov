@@ -1,0 +1,491 @@
+{
+  "Agency": {
+    "name": "Ministry of Digital",
+    "description": "Official Website Ministry of Digital Malaysia",
+    "JDN": {
+      "name": "Jabatan Digital Negara",
+      "abbr": "JDN"
+    },
+    "JPDP": {
+      "name": "Jabatan Perlindungan Data Peribadi",
+      "abbr": "JPDP"
+    },
+    "MDEC": {
+      "name": "Malaysia Digital Economy Corporation",
+      "abbr": "MDEC"
+    },
+    "MyDigital": {
+      "name": "MyDIGITAL Corporation",
+      "abbr": ""
+    },
+    "CSM": {
+      "name": "CyberSecurity Malaysia",
+      "abbr": "CSM"
+    },
+    "DNB": {
+      "name": "Digital Nasional Berhad",
+      "abbr": "DNB"
+    },
+    "MyNIC": {
+      "name": "MyNIC",
+      "abbr": ""
+    }
+  },
+  "Masthead": {
+    "official_gov_website": "Official Malaysia Government Website",
+    "how_to_identify": "Here's how you know",
+    "official": "Official government websites end with .gov.my",
+    "not_govmy": "If the link does not end with ",
+    "close_site": ", exit the website immediately even if it looks similar.",
+    "secure": "Secure websites use HTTPS",
+    "find_lock": "Look for a lock (",
+    "or": ") or ",
+    "precaution": " as an added precaution. If not present, do not share any sensitive information."
+  },
+  "Header": {
+    "home": "Home",
+    "ministry_profile": "Ministry Profile",
+    "announcements": "Announcements",
+    "achievements": "Achievements",
+    "policy": "Policy",
+    "directory": "Directory",
+    "contact_us": "Contact Us",
+    "dept_agency": "Departments & Agencies",
+    "statistics": "Statistics"
+  },
+  "Search": {
+    "type": "Type",
+    "search": "to search",
+    "default_placeholder": "Start typing to search",
+    "not_found": "No results found.",
+    "start_search": "Start typing to search"
+  },
+  "Home": {
+    "title": "Driving Digitalisation of the Nation",
+    "placeholder": "Find keywords: \u201cnews\u201d, \u201cpolicy\u201d, \u201cstaff name\u201d",
+    "popular_links": "Popular Links",
+    "Activity": {
+      "overline": "Latest Activities",
+      "title1": "Meeting between Digital Minister and the Japanese Ambassador to Malaysia",
+      "title2": "Malaysia-India Bilateral Meeting",
+      "title3": "MED4IRN Meeting No. 1/2024",
+      "title4": "Courtesy Visit from the Chinese Minister for Industry & Information Technology",
+      "title5": "World Digital Economy Technology (WDET) 2024",
+      "desc1": "This meeting aimed to strengthen bilateral relations between Malaysia and Japan in empowering potential cooperation in the fields of the digital economy, 5G, cybersecurity, and other areas of mutual interest.",
+      "desc2": "A courtesy visit from Mr. B.N. Reddy, High Commissioner of India, aimed to strengthen bilateral relations between Malaysia and India and discuss potential cooperation in the field of digital technology.",
+      "desc3": "The 1st 2024 meeting of the National Digital Economy and Fourth Industrial Revolution (4IR) Council (MED4IRN) was attended by the Ministry of Digital, the Secretary General of the Ministry of Digital, and the Deputy Secretary General of the Ministry of Digital.",
+      "desc4": "The purpose of this visit is to strengthen bilateral relations between Malaysia and China and discuss potential cooperation in the fields of artificial intelligence, 5G adaptation, cybersecurity, human capital development, and the digital economy.",
+      "desc5": "Deputy Digital Minister, Datuk Wilson Ugak Kumbong, attended the World Digital Economy Technology (WDET) 2024 in Jakarta, Indonesia."
+    },
+    "Achievement": {
+      "overline": "Timeline",
+      "title": "Latest Achievements",
+      "desc": "Our ministry continually works to deliver real impact for the nation.",
+      "date1": "7 Jul 2024",
+      "date2": "17 Jun 2024",
+      "date3": "7 Jun 2024",
+      "date4": "6 Jun 2024",
+      "date5": "5 Jun 2024",
+      "date6": "27 Mar 2024",
+      "date7": "12 Dec 2023",
+      "title1": "Cabinet approves PDPA amendments",
+      "title2": "MED4IRN Meeting No. 1/2024",
+      "title3": "Digital Nomad Pass expanded",
+      "title4": "Digital First strategy launched",
+      "title5": "1 million complete 'AI for Rakyat'",
+      "title6": "Cybersecurity Bill passed",
+      "title7": "Ministry of Digital formed",
+      "desc1": "Suggested amendments to the Personal Data Protection Act 2010 to be tabled in Parliament.",
+      "desc2": "Several strategic initiatives were approved by the Council, including the Digital Economy Blueprint.",
+      "desc3": "Eligibility expanded to include professionals or talents in areas other than IT or digital, given high demand.",
+      "desc4": "Foundation for accelerating digital services across the whole of government.",
+      "desc5": "1 million citizen completions within just 5 months, faster than the announced target of 1 year.",
+      "desc6": "This Bill will enhance cybersecurity though compliance with specific measures, standards and processes.",
+      "desc7": "The first ever standalone Digital portfolio, signalling Malaysia's commitment to its digitalisation agenda."
+    },
+    "Quicklinks": {
+      "title": "Quick Links",
+      "desc1": "Record your time of entry and exit at the office.",
+      "desc2": "Communicate and collaborate seamless across Government.",
+      "desc3": "Manage records electronically in compliance with procedures.",
+      "desc4": "Monitor and manage your online meetings.",
+      "desc5": "Access, check, and print your payslips.",
+      "desc6": "Manage human resources from appointment to termination.",
+      "desc7": "Procure products and services electronically.",
+      "mobile_apps": "Mobile Applications",
+      "gamma_portal": "GAMMA Portal"
+    },
+    "Broadcast": {
+      "title": "Latest Media",
+      "view_all": "View All"
+    }
+  },
+  "Footer": {
+    "follow_us": "Follow Us",
+    "about_us": "About Us",
+    "quick_links": "Quick Links",
+    "open_source": "Open Source",
+    "repo": "GitHub Repo",
+    "ui_ux": "Figma",
+    "all_rights_reserved": "All Rights Reserved",
+    "penafian": "Disclaimer",
+    "dasar-privasi": "Privacy Policy",
+    "safety": "Safety Policy",
+    "personal_data": "Personal Data Protection",
+    "last_update": "Last Updated"
+  },
+  "Accessibility": {
+    "menu_title": "Accessibility Menu (CTRL+U)",
+    "font_size": "Font Size",
+    "font_type": "Font Type",
+    "background_color": "Background Color",
+    "reset_default": "Reset to Default",
+    "small": "Small (80%)",
+    "normal": "Normal (100%)",
+    "large": "Large (120%)",
+    "extra_large": "Extra Large (140%)",
+    "default": "Default",
+    "arial": "Arial",
+    "times": "Times New Roman",
+    "verdana": "Verdana",
+    "white": "White",
+    "yellow": "Yellow",
+    "blue": "Blue",
+    "close_menu": "Close menu",
+    "accessibility_menu": "Accessibility Menu"
+  },
+  "SPLaSK": {
+    "site_map": "Site Map",
+    "site_map_available": "Site Map Available",
+    "mobile_apps_available": "Mobile Applications Available",
+    "mymesuarat_mobile_app": "MyMesyuarat Mobile App",
+    "online_services_available": "Online Services Available",
+    "procurement_available": "Procurement Services Available",
+    "ciodo": {
+      "publicising_agency": "Publicising an Agency CIO/CDO or Equivalent",
+      "cio_info": "CIO/CDO Information: YBrs. Encik Fabian Bigar - Secretary General",
+      "deputy_cio": "Deputy CIO: YBrs. Encik Shakib Bin Ahmad Shakir - Deputy Secretary General",
+      "deputy_cdo": "Deputy CDO: YBrs. Encik Ma. Sivanesan - Deputy Secretary General",
+      "chief_info_officer": "Chief Information Officer: {name} - {position}",
+      "leadership_info": "CIO/CDO Leadership Information",
+      "agency_leadership": "Agency Leadership Details",
+      "ministry_leadership": "Ministry Leadership"
+    }
+  },
+  "Privacy": {
+    "header": "Privacy Policy",
+    "your_privacy": "Your Privacy",
+    "your_privacy_desc": "This page explains the privacy policy that encompasses the use and protection of information submitted by visitors. If you make a transaction or send an email containing personal information, this information may be shared with other public agencies to assist in providing more effective and efficient services, for example in resolving complaints that require feedback from other agencies.",
+    "collected_info": "Information Collected",
+    "collected_info_desc": "No personal information will be collected while you are browsing this portal except for information submitted by you via email.\n\nWhat happens if I link to other portals/websites?\n\nThis portal contains links to other portals/websites. This privacy policy applies only to this website. It should be noted that the portals/websites linked may have different privacy policies, and visitors are advised to review and understand the privacy policies for each portal/website they visit.",
+    "policy_change": "Policy Change",
+    "policy_change_desc": "If this privacy policy is amended, the amendments will be updated on this page. By frequently browsing this page, you will be updated on the information collected, how it is used, and under certain conditions, how the information is shared with other parties.",
+    "personal_data": "Personal Data Protection",
+    "personal_data_act": "Personal Data Protection Act",
+    "personal_data_act_desc": "Jabatan Perlindungan Data Peribadi (JPDP) is an agency under the Ministry of Digital established on May 16, 2011, after Parliament passed the relevant Bill on the Personal Data Protection Act 2010 (APDP), Act 709.\n\nThe main responsibility of this department is to supervise the processing of individuals' personal data involved in commercial transactions by data users to prevent misuse and misappropriation by interested parties.\n\nThe security of users' personal data must be protected to prevent any form of misuse regarding the storage or processing of individuals' personal data. The public and private sectors in Malaysia are subject to commercial transactions under this APDP.\n\nIn enforcing the APDP, JPDP has mandated that all categories of personal data users, whether individual or private entities, except for the Government, must officially register to protect the rights of users and the public.\n\nJPDP is headed by a Director-General, assisted by a Deputy Director-General. There are three main divisions in JPDP, namely the Registration and Operations Division, the Monitoring Division, and the Legal Division.\n\nFor further information, please go to <a>http://www.pdp.gov.my</a>.",
+    "last_updated": "Last updated on 19th February 2024"
+  },
+  "Disclaimer": {
+    "header": "Disclaimer",
+    "desc": "The Ministry of Digital is not responsible for any loss or damage incurred from using the information on this portal."
+  },
+  "Info": {
+    "background": "Background",
+    "quote": "The establishment of a special ministry, namely the Ministry of Digital, shows Malaysia's commitment to its digitalisation agenda. Without this dedicated ministry, Malaysia will not be able to compete with other countries in the digital field.",
+    "author": "\u2013\u2013 The Right Honourable Prime Minister, Dato\u2019 Seri Anwar Ibrahim",
+    "desc1": "When announcing the cabinet reshuffle on December 12, 2023, the Right Honourable Prime Minister, Dato\u2019 Seri Anwar Ibrahim, initiated the creation of a new ministry, the Ministry of Digital.\n\nFollowing this, the Ministry of Digital was established to lead the nation's digital transformation efforts. This ministry was formed from the existing Ministry of Communications and Digital, with a realignment of digital functions to enable more focused, holistic, and effective implementation.\n\nFurthermore, the digitalisation functions within the public sector, which were previously led by the Administration Modernisation and Management Planning Unit (MAMPU), have also been enhanced through the restructuring of MAMPU into the National Digital Department (JDN), a department under the Ministry of Digital.",
+    "desc2": "The ministry was officially established on December 12, 2023, to drive the national digitalisation agenda through two main sectors, namely the Strategic Policy Sector and the Management Sector, with a total of seven divisions. To support the implementation of digital functions, two departments and five agencies were placed under the ministry's management, namely JDN, the Department of Personal Data Protection (JPDP), the Malaysia Digital Economy Corporation (MDEC), MyDIGITAL, CyberSecurity Malaysia (CSM), Digital Nasional Berhad (DNB), and MyNIC.",
+    "visi": "Vision",
+    "visi_desc": "Malaysia, a Digital Nation",
+    "misi": "Mission",
+    "misi_desc": "To lead the nation's digitalisation holistically and inclusively, and create a trusted and world-class national digital ecosystem.",
+    "Org": {
+      "title": "Ministry Leadership",
+      "menteri_name": "YB Gobind Singh Deo",
+      "menteri": "Digital Minister",
+      "timbalan_name": "YB Datuk Wilson Ugak Anak Kumbong",
+      "timbalan": "Deputy Digital Minister",
+      "ksu_name": "YBrs. Encik Fabian Bigar",
+      "ksu": "Secretary General",
+      "tksu1_name": "YBrs. Encik Shakib Bin Ahmad Shakir",
+      "tksu1": "Deputy Secretary General (Strategy & Management)",
+      "tksu2_name": "YBrs. Encik Ma. Sivanesan",
+      "tksu2": "Deputy Secretary General (Digital Development)"
+    },
+    "Role": {
+      "title": "Functions and Roles",
+      "desc1": "<b>Digitalising government services</b> to enhance efficiency, accessibility, and citizen engagement.",
+      "desc2": "Implementing <b>open data</b> initiatives to promote transparency, accountability, and innovation.",
+      "desc3": "Providing necessary <b>skills opportunities</b> in digital technology and ensuring citizens are not left behind in the digital transformation.",
+      "desc4": "<b>Protecting digital infrastructure, data, and citizens</b> from cyber threats and enforcing laws to protect personal data and privacy.",
+      "desc5": "Fostering the <b>digital economy</b> by supporting innovative entrepreneurship and digital startups.",
+      "desc6": "<b>Fostering the ecosystem</b> of digital infrastructure and technology to create competitive businesses."
+    },
+    "staff_directory": "Staff Directory"
+  },
+  "Announcements": {
+    "header": "Ministry of Digital Announcements",
+    "placeholder": "Find keywords: \u201cstatement\u201d, \"announcement\"",
+    "print": "Print",
+    "read": "Read",
+    "estimated_read": "{time, plural, =0 {0 minute} =1 {minute} other {# minutes}} read",
+    "type": {
+      "announcement": "Announcement",
+      "media_release": "Media Release",
+      "speech": "Speech Collection"
+    }
+  },
+  "Achievements": {
+    "header": "Our Achievements",
+    "placeholder": "Find keywords",
+    "past_achievements": "Past achievements",
+    "filter_by": "Filter achievements by date range",
+    "type": {
+      "type": "Type",
+      "all": "All",
+      "product_launch": "Product Launch",
+      "policy": "Policy",
+      "collaboration": "Collaboration",
+      "miscellaneous": "Miscellaneous",
+      "not_achievement": "Not Achievement"
+    }
+  },
+  "Statistics": {
+    "header": "Ministry of Digital Statistics",
+    "description": "Comprehensive overview of Malaysia's digital progress",
+    "important_note": "Important Note",
+    "note_text": "This data is updated regularly and based on official sources. For the latest information, please refer to official Ministry of Digital reports.",
+    "digital_stats_title": "Digital Statistics",
+    "digital_stats_description": "Key metrics and indicators showing Malaysia's digital transformation progress across various sectors.",
+    "page_stats_title": "Page Statistics",
+    "page_stats_description": "Analytics and accessibility metrics for this website, including visitor data and WCAG compliance scores.",
+    "categories": {
+      "digital_adoption": "Digital Adoption",
+      "infrastructure": "Digital Infrastructure",
+      "cybersecurity": "Cybersecurity",
+      "digital_economy": "Digital Economy"
+    },
+    "visitor_chart": {
+      "title": "Number of Website Visitors",
+      "subtitle": "Number of visitors to the Ministry of Digital website",
+      "real_data": "Real data from Tinybird API",
+      "no_data": "No data available",
+      "no_data_range": "No visitor data available for selected range"
+    },
+    "time_range": {
+      "label": "Time Range",
+      "7d": "7 Days",
+      "30d": "30 Days",
+      "90d": "90 Days",
+      "1y": "1 Year"
+    },
+    "metrics": {
+      "current_visitors": "Current Visitors",
+      "unique_visitors": "Unique Visitors",
+      "cumulative": "Cumulative",
+      "vs_previous_week": "vs Previous Week"
+    },
+    "chart": {
+      "date": "Date",
+      "daily_visitors": "Daily Visitors",
+      "cumulative_visitors": "Cumulative Visitors",
+      "traffic": "Traffic",
+      "visitors": "Visitors",
+      "users": "Users",
+      "data_source": "Data source",
+      "tinybird_api": "Tinybird API",
+      "no_data": "No data",
+      "showing_points": "Showing {count} data points",
+      "total": "Total"
+    },
+    "traffic_sources": {
+      "title": "Traffic Sources",
+      "direct": "Direct Traffic",
+      "google": "Google Search",
+      "bing": "Bing Search",
+      "facebook": "Facebook",
+      "linkedin": "LinkedIn",
+      "internal": "Internal",
+      "social": "Social Media",
+      "other": "Other Sources",
+      "no_data": "No traffic source data available"
+    },
+    "aggregated": {
+      "title": "Traffic Sources Over Time",
+      "data_type": "Data Type",
+      "referrers": "Traffic Sources",
+      "locations": "Locations",
+      "browsers": "Browsers",
+      "devices": "Devices",
+      "referrers_title": "Traffic Sources Over Time",
+      "locations_title": "Visitor Locations Over Time",
+      "browsers_title": "Browser Usage Over Time",
+      "devices_title": "Device Types Over Time",
+      "total_visits": "Total Visits",
+      "peak_day": "Peak Day",
+      "avg_daily": "Avg Daily",
+      "days_tracked": "Days Tracked"
+    },
+    "locations": {
+      "title": "Visitor Locations (Top 10)",
+      "kuala_lumpur": "Kuala Lumpur",
+      "selangor": "Selangor",
+      "johor": "Johor",
+      "penang": "Penang",
+      "perak": "Perak",
+      "other": "Other States",
+      "no_data": "No location data available"
+    },
+    "browsers": {
+      "title": "Browser Usage",
+      "others": "Others",
+      "no_data": "No browser data available"
+    },
+    "devices": {
+      "title": "Device Types",
+      "desktop": "Desktop",
+      "mobile": "Mobile",
+      "tablet": "Tablet",
+      "other": "Other",
+      "no_data": "No device data available"
+    },
+    "pages": {
+      "title": "Most Visited Pages",
+      "home": "Home",
+      "directory": "Directory",
+      "profile": "Ministry Profile",
+      "contact": "Contact Us",
+      "news": "News",
+      "policy": "Policy",
+      "achievement": "Achievement",
+      "disclaimer": "Disclaimer",
+      "privacy": "Privacy Policy",
+      "no_data": "No page data available"
+    },
+    "news": {
+      "title": "Most Visited News",
+      "hits": "Hits",
+      "legend_title": "News Articles",
+      "no_data": "No news data available"
+    },
+    "download_csv": "Download CSV",
+    "download_json": "Download JSON"
+  },
+  "Policy": {
+    "header": "Policy Documents",
+    "search_placeholder": "Search for keyword (e.g. title, description)",
+    "table_header": {
+      "title": "Title",
+      "type": "Type",
+      "description": "Description",
+      "date": "Date",
+      "download": "Download",
+      "all": "All"
+    },
+    "type": {
+      "act": "Act",
+      "document": "Policy Document",
+      "guideline": "Guideline",
+      "circular": "Circular"
+    }
+  },
+  "Directory": {
+    "header": "Staff Directory",
+    "search_placeholder": "Search for keyword (e.g. name, position, email)",
+    "table_header": {
+      "nama": "Name",
+      "bhg": "Division",
+      "gred": "Grade",
+      "jawatan": "Position",
+      "telefon": "Phone No.",
+      "alamat": "address",
+      "ecard": "E Card",
+      "emel": "Email (@digital.gov.my)",
+      "semua": "All Divisions",
+      "viewcard": "View Card",
+      "savecontact": "Save Contact"
+    }
+  },
+  "Contact": {
+    "header": "Contact Us",
+    "office": "Office",
+    "telephone": "Telephone",
+    "telephone_number": "+603-8000 8000",
+    "email": "E-mail",
+    "email_address": "webmaster@digital.com.my"
+  },
+  "Feedback": {
+    "button": "Feedback & Response",
+    "title": "Feedback & Response",
+    "aduan": {
+      "tab": "Complaint",
+      "name": "Name",
+      "id": "Identification Number",
+      "address": "Your Address",
+      "phone": "Phone Number",
+      "email": "Email",
+      "agency": "Complaint towards Department/Agency",
+      "message": "Complaint/Response Statement",
+      "placeholder": "Write your complaint/feedback",
+      "submit": "Submit"
+    },
+    "pertanyaan": {
+      "tab": "Inquiry",
+      "name": "Name",
+      "id": "Identification Number",
+      "address": "Your Address",
+      "phone": "Phone Number",
+      "email": "Email",
+      "agency": "Inquiry towards Department/Agency",
+      "message": "Inquiry",
+      "placeholder": "Write your question",
+      "submit": "Submit"
+    },
+    "cadangan": {
+      "tab": "Suggestion",
+      "name": "Name",
+      "id": "Identification Number",
+      "address": "Your Address",
+      "phone": "Phone Number",
+      "email": "Email",
+      "agency": "Suggestion towards Department/Agency",
+      "message": "Suggestion",
+      "placeholder": "Write your suggestion",
+      "submit": "Submit"
+    },
+    "success": {
+      "title": "Successfully Sent!",
+      "desc": "Your feedback has been successfully submitted. Our officers will contact you for any further communication.",
+      "continue": "Continue"
+    },
+    "validation": {
+      "ic_format_error": "Identification number must be in format 000000-00-0000",
+      "email_format_error": "Please enter a valid email address",
+      "submission_failed": "Submission failed. Please try again."
+    },
+    "placeholders": {
+      "ic_format": "000000-00-0000",
+      "ic_title": "Format: 000000-00-0000",
+      "phone": "12 9999 999",
+      "email": "your-email@example.com.my",
+      "agency": "Ministry of Digital"
+    }
+  },
+  "Datepicker": {
+    "from": "From",
+    "to": "To"
+  },
+  "Pagination": {
+    "previous": "Previous",
+    "page_of": "{ current } of { total }",
+    "next": "Next"
+  },
+  "Table": {
+    "no_data": "No results matched your query."
+  },
+  "404": {
+    "not_found": "Not Found",
+    "cant_find": "Could not find requested resource",
+    "back": "Return Home"
+  }
+}
