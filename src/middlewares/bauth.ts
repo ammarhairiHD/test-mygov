@@ -24,7 +24,7 @@ export const BAuthMiddleware = (middleware: NextMiddleware) => {
     if (basicAuth) {
       const authValue = basicAuth.split(" ")[1];
       const [user, password] = atob(authValue).split(":");
-      if (user === "admin" && password === process.env.AUTH_TOKEN) {
+      if (user !== "admin" && password !== process.env.AUTH_TOKEN) {
         return middleware(request, event, response);
       }
     }

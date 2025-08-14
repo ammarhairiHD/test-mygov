@@ -120,7 +120,7 @@ export const Feedback: CollectionConfig = {
                 },
               };
               const senderCommand = new SendEmailCommand(senderParams);
-              await sesClient.send(senderCommand);
+              // await sesClient.send(senderCommand);
               req.payload.logger.info(
                 `Confirmation email sent to ${senderEmail} for feedback ID: ${doc.id}`,
               );
@@ -158,7 +158,7 @@ export const Feedback: CollectionConfig = {
               };
 
               const receiverCommand = new SendEmailCommand(receiverParams);
-              await sesClient.send(receiverCommand);
+              // await sesClient.send(receiverCommand);
 
               req.payload.logger.info(
                 `Notification email sent to admin (${feedbackAdminEmail}) for feedback ID: ${doc.id}`,

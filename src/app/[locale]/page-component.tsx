@@ -10,6 +10,7 @@ import { cn } from "@/lib/utils";
 import { Achievement, Broadcast, Homepage, SiteInfo } from "@/payload-types";
 import { getTranslations } from "next-intl/server";
 import React, { FC } from "react";
+import Image from "next/image";
 
 import AggregatedCharts from "@/components/home/aggregated-charts";
 
@@ -56,21 +57,18 @@ async function getAggregatedData() {
   }
 
   try {
-    const res = await fetch(
-      `${baseUrl}/v0/pipes/KD_PORTAL_AGGREGATED.json`,
-      { 
-        headers: {
-          'Authorization': `Bearer ${token}`,
-          'Content-Type': 'application/json',
-        },
-        next: { revalidate: 300 }
+    const res = await fetch(`${baseUrl}/v0/pipes/KD_PORTAL_AGGREGATED.json`, {
+      headers: {
+        Authorization: `Bearer ${token}`,
+        "Content-Type": "application/json",
       },
-    );
-    
+      next: { revalidate: 300 },
+    });
+
     if (!res.ok) {
       return [];
     }
-    
+
     const json = await res.json();
     return json.data || [];
   } catch {
@@ -87,7 +85,7 @@ const HomePageComponent = async ({
 }: Props) => {
   const t = await getTranslations();
   const aggregatedData: TinybirdAggregatedData[] = await getAggregatedData();
-  
+
   // Generate timestamp on server side to avoid hydration mismatch
   const timestamp = new Date().toISOString().slice(0, 19).replace("T", " ");
 
@@ -140,21 +138,39 @@ const HomePageComponent = async ({
           </div>
         )}
 
-        <div className="col-span-4 col-start-2 flex w-full flex-col items-center gap-y-9 px-4.5 py-[120px] text-center md:px-6">
+        <div className="col-span-4 col-start-2 flex w-full items-center gap-y-9 px-4.5 py-[120px] text-start md:px-6">
           <div className="space-y-6">
+            <div>MYGOV MALAYSIA</div>
             <Overline className="text-base font-bold">
               {siteInfo.site_name}
             </Overline>
             <h1 className="text-balance font-poppins text-[32px]/10 font-semibold sm:text-hmd">
               {t("Home.title")}
             </h1>
+            <div>Menyatukan Perkhidmatan Kerajaan dalam Satu Aplikasi</div>
+            <div className="flex gap-4.5">
+              <div>Muat turun di google play</div>
+              <div>Muat turun di app store</div>
+            </div>
+            <div className="flex gap-2">
+              <div>Sebuah inisiatif </div>
+              <div>sentuhan madani</div>
+            </div>
           </div>
+          {/* <Image
+            src={"/"}
+            height={80}
+            width={80}
+            className={cn(
+              "size-20 select-none rounded-lg border-4 border-white object-contain shadow-card",
+            )}
+            alt=""
+          /> */}
 
-          <div className="w-full space-y-4">
+          {/* <div className="w-full space-y-4">
             <HomeSearchBar locale={locale} />
-
-            {/* Disable Pautan Popular for now */}
-            {/* <div className="max-w-[800px] space-y-3 text-black-700">
+            Disable Pautan Popular for now
+            <div className="max-w-[800px] space-y-3 text-black-700">
               <p className="text-sm">{t("Home.popular_links")}:</p>
               <div className="flex flex-wrap justify-center gap-1.5">
                 {Array(5)
@@ -177,8 +193,8 @@ const HomePageComponent = async ({
                     </div>
                   ))}
               </div>
-            </div> */}
-          </div>
+            </div>
+          </div> */}
         </div>
       </section>
 

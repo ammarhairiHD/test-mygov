@@ -1,6 +1,6 @@
 {
   "Agency": {
-    "name": "Kementerian Digital",
+    "name": "MyGOV Malaysia",
     "description": "Portal Rasmi Kementerian Digital Malaysia",
     "JDN": {
       "name": "Jabatan Digital Negara",
@@ -61,7 +61,7 @@
     "start_search": "Mula menaip untuk membuat carian"
   },
   "Home": {
-    "title": "Menerajui Pendigitalan Negara",
+    "title": "Aplikasi Pusat Sehenti Digital Perkhidmatan Kerajaan",
     "placeholder": "Cari kata kunci: \u201ctajuk berita\u201d, \u201cdasar\u201d, \u201cnama staff\u201d",
     "popular_links": "Pautan Popular",
     "Activity": {
